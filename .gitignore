@@ -1,0 +1,13 @@
+# Private: never upload these
+config_private.py
+data/
+*.key
+*.db
+.env
+
+# Local files
+.venv/
+__pycache__/
+.pytest_cache/
+test_data/
+output/
